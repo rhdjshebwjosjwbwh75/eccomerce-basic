@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile - Chi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .earphone {
+            width: 40px;
+            height: 40px;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body class="bg-[#838383] flex items-center justify-center min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="bg-[#838383] fixed top-0 left-0 right-0 z-50 text-black px-4 py-2 flex justify-between items-center">
+        <!-- Logo -->
+        <div class="flex items-center gap-1 font-bold text-lg">
+            <span>EarPho</span>
+            <span class="text-2xl">🎧</span>
+            <span>e</span>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="hidden md:flex gap-6 text-white font-medium">
+            <a href="rhome.html" class="hover:text-black">Home</a>
+            <a href="#" class="hover:text-black">Shop</a>
+            <a href="#" class="hover:text-black">Brand</a>
+            <a href="#" class="hover:text-black">Contact</a>
+        </div>
+
+        <!-- Icons -->
+        <div class="flex items-center gap-4">
+            <img src="cart.png" class="h-6 w-6" alt="Cart">
+            <img src="apencarian.png" class="h-5 w-5" alt="Search">
+            <img src="iprofile.png" class="w-10 hover:scale-110 transition duration-150" alt="Profile">
+        </div>
+    </nav>
+
+    <!-- Profile Card -->
+    <div class="relative bg-white rounded-xl shadow-lg p-8 w-80 text-center mt-20">
+        <!-- Earphones Images -->
+        <img src="image 5.png" alt="Earphone Left" class="earphone left-0 -top-5 h-20 w-20">
+        <img src="image 4.png" alt="Earphone Right" class="earphone right-0 -top-5 h-20 w-20 transform scale-x-[-1]">
+
+        <!-- Foto Profil -->
+        <img src="iprofile.png" class="w-24 h-24 rounded-full mx-auto shadow mb-4" alt="Foto Chi">
+
+        <!-- Info Profil -->
+        <h2 class="text-xl font-bold text-gray-800" id="nickname">Chi</h2>
+        <p class="text-gray-600" id="fullname">Chinatsu Kono</p>
+        <p class="text-gray-800 font-semibold mt-1" id="phone">037486579865</p>
+
+        <!-- Tombol Edit -->
+        <button onclick="toggleEdit()" class="mt-4 text-sm text-blue-500 hover:underline">Edit Profil</button>
+
+        <!-- Form Edit -->
+        <div id="edit-form" class="hidden mt-4 text-left">
+            <label class="block text-sm text-gray-600 mt-2">Nama Panggilan</label>
+            <input type="text" id="inputNickname" class="border rounded px-2 py-1 w-full" />
+
+            <label class="block text-sm text-gray-600 mt-2">Nama Lengkap</label>
+            <input type="text" id="inputFullname" class="border rounded px-2 py-1 w-full" />
+
+            <label class="block text-sm text-gray-600 mt-2">Nomor Telepon</label>
+            <input type="text" id="inputPhone" class="border rounded px-2 py-1 w-full" />
+
+            <button onclick="saveProfile()"
+                class="bg-blue-600 text-white px-4 py-1 rounded mt-3 w-full hover:bg-blue-700">Simpan</button>
+        </div>
+
+        <!-- Tombol Logout -->
+        <button onclick="window.location.href='Landing.html'"
+            class="mt-4 bg-gray-800 text-white px-4 py-2 rounded hover:bg-gray-900">
+            Log Out
+        </button>
+
+
+    <!-- JS Profile -->
+    <script src="/ddg rehan/Taild/js/profile.js"></script>
+</body>
+
+</html>
